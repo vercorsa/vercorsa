@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44">
+  <defs>
+    <clipPath id="reveal">
+      <rect x="0" y="0" width="900" height="44">
+        <animate attributeName="width" values="0;900;900;0" keyTimes="0;0.45;0.9;1" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#reveal)">
+    <text x="450" y="29" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#d3122a">彼岸花 — o perfil floresce aqui</text>
+  </g>
+</svg>
