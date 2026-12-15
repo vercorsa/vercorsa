@@ -28,7 +28,7 @@
 
 <div align="center">
 
-<a href="https://github.com/vercorsa/Processing-Neo4j-AnimalGallery"><img src="assets/proj-neo4j-gallery.svg" alt="Processing-Neo4j-AnimalGallery" width="48%" /></a> <a href="https://github.com/vercorsa/Projeto.2Sem"><img src="assets/proj-2sem.svg" alt="Projeto.2Sem" width="48%" /></a>
+<a href="https://github.com/vercorsa/Processing-Neo4j-AnimalGallery"><img src="assets/proj-neo4j-gallery.svg" alt="Processing-Neo4j-AnimalGallery" width="48%" /></a> <a href="https://github.com/vercorsa/petcare"><img src="assets/proj-petcare.svg" alt="petcare" width="48%" /></a>
 
 </div>
 
